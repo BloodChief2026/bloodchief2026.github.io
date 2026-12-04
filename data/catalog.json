@@ -65,7 +65,15 @@
       "lcpdfrUrl": "",
       "links": [],
       "category": "LSPDFR Plugin",
-      "additionalDownloads": []
+      "additionalDownloads": [
+        {
+          "title": "BCJFSDK",
+          "type": "SDK",
+          "version": "0.0.0",
+          "description": "**Purpose of the BCJF SDK**\n\nThe Blood Chief Justice Framework (BCJF) SDK is designed to allow third-party developers to integrate their own GTA V and LSPDFR plugins with BCJF without requiring access to its private source code.\n\nThe SDK aims to provide developers with controlled access to various BCJF systems, including backup services, dispatch, police reports, officer profiles, career progression, XP, performance points, ALPR, BOLOs, callouts, and other framework features.\n\nFor example, a callout developer could integrate BCJF\u0027s backup services into their callouts, automatically transfer incident information into the reporting system, or register callout outcomes with the officer\u0027s career progression system without having to develop those systems from scratch.\n\nThe overall goal is to create a more connected, realistic, and expandable LSPDFR experience while encouraging collaboration between developers.\n\nThe SDK is intended to support optional integrations, allowing developers to maintain their plugins as standalone projects while providing additional functionality when BCJF is installed.\n\nBCJF\u0027s internal source code will remain private, while the public SDK will provide documented APIs, integration methods, and development examples.\n\nAs BCJF continues to evolve, the SDK will also be expanded to support additional systems and integration opportunities. Available functionality will depend on the installed BCJF and SDK versions.",
+          "url": "https://github.com/BloodChief2026/bloodchief2026.github.io/releases/download/mod-downloads/f030e860f3545d0327edaf6392865e79ce8e7dd99c2f0c5d6f1537dccac1d5b0.zip"
+        }
+      ]
     }
   ]
 }
