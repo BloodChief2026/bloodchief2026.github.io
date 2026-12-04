@@ -1,0 +1,43 @@
+{
+  "mods": [
+    {
+      "id": "aet",
+      "title": "Ambient Emergency Traffic",
+      "game": "GTA V",
+      "code": "AET",
+      "releases": [],
+      "shortDescription": "Increases ambient police, ambulance and fire department activity throughout GTA V.",
+      "fullDescription": "",
+      "lcpdfrUrl": "",
+      "links": [],
+      "category": "LSPDFR Plugin",
+      "additionalDownloads": []
+    },
+    {
+      "id": "partners",
+      "title": "LSPDFR Partners",
+      "game": "GTA V",
+      "code": "LP",
+      "releases": [],
+      "shortDescription": "Autonomous AI patrol partners and radio communications for LSPDFR.",
+      "fullDescription": "",
+      "lcpdfrUrl": "",
+      "links": [],
+      "category": "LSPDFR Plugin",
+      "additionalDownloads": []
+    },
+    {
+      "id": "bcjf",
+      "title": "Blood Chief Justice Framework",
+      "game": "GTA V",
+      "code": "BCJF",
+      "releases": [],
+      "shortDescription": "A justice framework featuring traffic stops, investigations, civilian records, courts, evidence and booking.",
+      "fullDescription": "",
+      "lcpdfrUrl": "",
+      "links": [],
+      "category": "LSPDFR Plugin",
+      "additionalDownloads": []
+    }
+  ]
+}
